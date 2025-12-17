@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rizz Lines _Salim</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Rizz Lines _Salim - Random flirting lines, funny lines, Instagram bio ideas, quotes of the day, copy & share. Viral interactive site.">
+<p id="user-info" style="font-size:14px; opacity:0.8;"></p>
+
+<header>
+  <h1>🔥 Rizz Lines _Salim</h1>
+  <p>Pick your mood, get lines, copy & share 😎</p>
+  <p id="user-info"></p>
+  <button class="dark-toggle" onclick="toggleDark()">🌙 Dark / Light Mode</button>
+<p id="user-info" style="font-size:14px; opacity:0.8;"></p>
+
+</header>
+
+<!-- Button Container -->
+<div class="button-container">
+  <a href="quotes.html" class="fancy-button">generate quotes</a>
+</div>
+
+<style>
+/* Container centering */
+.button-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* Full viewport height */
+  background: linear-gradient(135deg, #ff2d55, #6a0dad);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Fancy Button */
+.fancy-button {
+  position: relative;
+  padding: 20px 50px;
+  color: #fff;
+  text-transform: uppercase;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 20px;
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+  border: none;
+  border-radius: 50px;
+  text-decoration: none;
+  overflow: hidden;
+  transition: 0.5s;
+  box-shadow: 0 0 20px rgba(255,65,108,0.6), 0 0 40px rgba(255,65,108,0.4), 0 0 60px rgba(255,65,108,0.2);
+}
+
+/* Glowing effect on hover */
+.fancy-button:hover {
+  color: #fff;
+  background: linear-gradient(45deg, #ff4b2b, #ff416c);
+  box-shadow: 0 0 30px rgba(255,65,108,1), 0 0 60px rgba(255,65,108,0.8), 0 0 90px rgba(255,65,108,0.6);
+  transform: scale(1.1);
+}
+
+/* Animated background shine */
+.fancy-button::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: rgba(255, 255, 255, 0.2);
+  transform: rotate(45deg);
+  transition: 0.5s;
+  opacity: 0;
+}
+.fancy-button:hover::before {
+  top: -10%;
+  left: -10%;
+  opacity: 1;
+}
+</style>
+
+
+</head>
+<body> 
+
+
+
+
+
+<!-- Mood Selector -->
+<section class="mood-selector">
+  <button onclick="setMood('playful')" class="cat-btn playful">Playful 😜</button>
+  <button onclick="setMood('confident')" class="cat-btn confident">Confident 💪</button>
+  <button onclick="setMood('smooth')" class="cat-btn smooth">Smooth 😎</button>
+  <button onclick="setMood('funny')" class="cat-btn funny">Funny 😆</button>
+  <button onclick="setMood('instagram')" class="cat-btn instagram">Instagram Bio 📸</button>
+</section>
+
+<!-- Line Generator -->
+<section class="generator">
+  <h2 id="mood-title">Your Line:</h2>
+  <div id="line-box" class="line-box" onclick="copyLine(this)">Choose a mood above to get started!</div>
+  <div class="share-buttons">
+    <button onclick="shareWhatsApp()">📲 Share WhatsApp</button>
+    <button onclick="shareInstagram()">📸 Share Instagram</button>
+    <button onclick="shareTikTok()">🎵 Share TikTok</button>
+  </div>
+  <button id="new-line" class="cat-btn" onclick="generateLine()">Generate New Line</button>
+</section>
+
+<!-- Line Mashup Generator -->
+<section class="mashup">
+  <h2>🎉 Line Mashup Generator</h2>
+  <p>Select two lines to create a super rizz line!</p>
+  <button class="cat-btn" onclick="generateMashup()">Generate Mashup</button>
+  <div id="mashup-box" class="line-box" onclick="copyLine(this)">Mashup appears here!</div>
+</section>
+
+<!-- Quotes of the Day -->
+<section class="quotes">
+  <h2>💡 Quotes of the Day</h2>
+  <div id="quote-box" class="line-box" onclick="copyLine(this)">Click generate to see a quote!</div>
+  <button class="cat-btn" onclick="generateQuote()">New Quote</button>
+</section>
+
+
+<!-- User-Submitted Lines -->
+<section class="user-lines">
+  <h2>✍️ User Submitted Lines</h2>
+  <input type="text" id="user-line-input" placeholder="Type your rizz line here">
+  <button class="cat-btn" onclick="submitLine()">Submit Line</button>
+  <ul id="user-lines-list"></ul>
+</section>
+
+<!-- Popular Lines -->
+<section class="popular">
+  <h3>🔥 Most Copied Lines</h3>
+  <ul id="popular-lines"></ul>
+</section>
+
+<footer>
+  <div class="nav-buttons">
+    <a href="contact.html">📧 Contact</a>
+    <a href="privacy.html">🔒 Privacy</a>
+  </div>
+  <p>&copy; 2025 Rizz Lines _Salim. All rights reserved.</p>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
